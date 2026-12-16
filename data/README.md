@@ -1,12 +1,13 @@
 # Data file: `lipdigits_crops_v3.npz`
 
 Size: 254,501,425 bytes (about 243 MiB). **Not stored in git** (it is larger than GitHub's 100 MB file limit and
-`*.npz` is ignored in `.gitignore`). It is distributed as a release asset / archive record; download it and place it
-in this folder or next to the scripts.
+`*.npz` is ignored in `.gitignore`). It is distributed through a Zenodo record with restricted access (see
+`DATA_NOTICE.md`); after access is granted, download it and place it in this folder or next to the scripts.
 
 SHA-256: `2a808b10889211eb87a06b689de7226b2261e232190e3d0e6c0ec9085456ea03`
 
-Download: **[Authors: add the link to the release asset or archive record here.]**
+Request access: https://doi.org/10.5281/zenodo.25298452 (the description and metadata are public; the file is
+released on request to researchers who accept the terms in `DATA_NOTICE.md`; licence CC BY-NC 4.0).
 
 Read it with `numpy.load(path)` (no pickle needed). Arrays, N = 1853 clips:
 
