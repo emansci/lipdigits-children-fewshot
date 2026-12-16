@@ -7,10 +7,13 @@ contains no audio, no full-frame video, no faces outside the mouth region, and n
 codes (C01 to C31). Age in whole years, gender and recording batch are given per child.
 
 ## How the data were collected
-Data collection took place with the permission of the participating schools, following an administrative
-facilitation letter of the College of Science, Al-Nahrain University, addressed to the schools. The schools and the
-parents agreed, verbally, to the use of the children's data (mouth-region images and voice recordings) for research.
-The audio recordings are not part of this release.
+The corpus was recorded in Baghdad in three batches in 2026. The first batch (11 girls, ages 4 to 12) consists of
+relatives of the first author; their parents, close family members, agreed to the recording and to the research use of
+the children's data (mouth-region images and voice recordings). The second and third batches (20 children) were
+recruited through two primary schools, with the permission of the schools, following two administrative facilitation
+letters of the College of Science, Al-Nahrain University (`ع.ص/2/3/5527` and `ع.ص/2/3/5528`, both dated 1 November
+2026), each addressed to one school. The schools and the parents agreed, verbally, to the use of the children's data
+(mouth-region images and voice recordings) for research. The audio recordings are not part of this release.
 
 ## Access
 The data file is held in a Zenodo record with **restricted access**: the description is public, and the file is
