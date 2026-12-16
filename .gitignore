@@ -1,0 +1,9 @@
+# never commit pixel data, audio or video: the data file is distributed separately (see data/README.md)
+*.npz
+*.mp4
+*.mov
+*.wav
+*.zip
+*.pt
+__pycache__/
+.ipynb_checkpoints/

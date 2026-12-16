@@ -1,0 +1,47 @@
+{
+ "torch": "2.14.1+cu130",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "python": "3.13.18",
+ "device": "cuda",
+ "gpu": "Tesla T4",
+ "cfg": {
+  "SEED": 1,
+  "CROP": 56,
+  "EPOCHS": 40,
+  "BS": 64,
+  "LR": 0.002,
+  "WD": 0.05,
+  "WARM": 3,
+  "WIDTH": 32,
+  "D": 128,
+  "E": 128,
+  "VAL_FRAC": 0.15,
+  "KS": [
+   1,
+   2,
+   3
+  ],
+  "DRAWS": 20,
+  "DRAWS_BN": 10,
+  "XV_DRAWS": 10,
+  "TUNE_K": 2,
+  "TUNE_DRAWS": 3,
+  "STEPS": {
+   "head": 30,
+   "lora": 30,
+   "bn": 10
+  },
+  "LORA_R": 4,
+  "L2SP": 0.1,
+  "FOLDS": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "quick": false,
+ "synth": false
+}

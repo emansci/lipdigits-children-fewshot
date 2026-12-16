@@ -1,0 +1,23 @@
+fold 3: train 1170 samples (20 children) | val 319 (['C02', 'C05', 'C06', 'C20']) | test 364 ([np.str_('C09'), np.str_('C11'), np.str_('C22'), np.str_('C24'), np.str_('C28'), np.str_('C29'), np.str_('C31')])
+  epoch 01/40 train loss 2.814 | val acc 10.0 | best 10.0
+  epoch 06/40 train loss 1.463 | val acc 55.5 | best 55.5
+  epoch 11/40 train loss 1.147 | val acc 50.5 | best 60.2
+  epoch 16/40 train loss 0.966 | val acc 56.7 | best 61.1
+  epoch 21/40 train loss 0.865 | val acc 63.0 | best 64.9
+  epoch 26/40 train loss 0.772 | val acc 69.0 | best 69.0
+  epoch 31/40 train loss 0.681 | val acc 71.2 | best 71.2
+  epoch 36/40 train loss 0.652 | val acc 72.1 | best 72.1
+  epoch 40/40 train loss 0.632 | val acc 72.1 | best 72.1
+  base accuracy on test children: both 77.7 | front 73.6 | side 69.8 | val 72.1
+  tuned proto tau: 0.5:70.9, 1:70.4, 2:68.1, 4:68.6, 8:69.1 -> 0.5
+  tuned head lr: 0.003:68.1, 0.01:67.4, 0.03:67.4, 0.1:64.9 -> 0.003
+  tuned lora lr: 0.001:67.6, 0.003:69.3, 0.01:65.8 -> 0.003
+  tuned bn lr: 0.0003:69.9, 0.001:69.5, 0.003:67.2 -> 0.0003
+  child C09 done (302s)
+  child C11 done (354s)
+  child C22 done (381s)
+  child C24 done (434s)
+  child C28 done (486s)
+  child C29 done (537s)
+  child C31 done (589s)
+fold 3 finished in 9.8 min

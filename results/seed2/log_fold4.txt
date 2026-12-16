@@ -1,0 +1,20 @@
+fold 4: train 1278 samples (23 children) | val 215 (['C17', 'C21', 'C25', 'C28']) | test 360 ([np.str_('C03'), np.str_('C08'), np.str_('C16'), np.str_('C26')])
+  epoch 01/40 train loss 2.677 | val acc 9.8 | best 9.8
+  epoch 06/40 train loss 1.454 | val acc 48.8 | best 53.0
+  epoch 11/40 train loss 1.163 | val acc 63.7 | best 67.0
+  epoch 16/40 train loss 1.038 | val acc 52.6 | best 73.0
+  epoch 21/40 train loss 0.917 | val acc 71.2 | best 75.3
+  epoch 26/40 train loss 0.794 | val acc 71.2 | best 78.6
+  epoch 31/40 train loss 0.722 | val acc 82.3 | best 82.3
+  epoch 36/40 train loss 0.669 | val acc 79.1 | best 82.3
+  epoch 40/40 train loss 0.672 | val acc 79.5 | best 82.3
+  base accuracy on test children: both 56.7 | front 58.6 | side 48.1 | val 82.3
+  tuned proto tau: 0.5:85.3, 1:85.2, 2:84.4, 4:82.7, 8:83.5 -> 0.5
+  tuned head lr: 0.003:87.1, 0.01:87.1, 0.03:85.6, 0.1:83.8 -> 0.01
+  tuned lora lr: 0.001:88.2, 0.003:88.9, 0.01:84.1 -> 0.003
+  tuned bn lr: 0.0003:81.3, 0.001:88.7, 0.003:90.5 -> 0.003
+  child C03 done (244s)
+  child C08 done (292s)
+  child C16 done (336s)
+  child C26 done (381s)
+fold 4 finished in 6.3 min
